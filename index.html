@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>TP3 - Déchets DEEE en France (2009-2021)</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Import de D3.js v7 -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <h1>Tonnages de DEEE en déchèterie par département</h1>
+
+  <!-- Contrôle temporel (Étape 8 du TP) -->
+  <div class="controls">
+    <label for="slider">Année : <strong><span id="annee-label">2009</span></strong></label><br>
+    <input id="slider" type="range" value="0" min="0" max="6" step="1">
+  </div>
+
+  <!-- Conteneur de la carte -->
+  <div id="map"></div>
+
+  <!-- Info-bulle masquée par défaut (Étape 5 du TP) -->
+  <div id="tooltip"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

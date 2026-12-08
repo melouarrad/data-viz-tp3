@@ -1,0 +1,41 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  color: #222;
+}
+
+.controls {
+  margin: 1.5rem 0;
+}
+
+#slider {
+  width: 280px;
+  cursor: pointer;
+}
+
+path {
+  stroke: #ffffff;
+  stroke-width: 0.7px;
+  transition: opacity 0.2s;
+}
+
+path:hover {
+  stroke: #000;
+  stroke-width: 1.5px;
+}
+
+/* Style indispensable pour que le tooltip suive la souris sans bloquer le survol */
+#tooltip {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  background: rgba(20, 20, 20, 0.9);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  text-align: left;
+}
